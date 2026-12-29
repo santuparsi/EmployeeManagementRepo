@@ -16,7 +16,10 @@ public sealed class EmployeeStore
     public IReadOnlyList<Employee> GetAll()
     {
         lock (_gate)
-            return _employees.Values.OrderBy(employee => employee.Id).ToArray();
+            return _employees.Values
+    .OrderBy(employee => employee.Name)
+    .ThenBy(employee => employee.Id)
+    .ToArray();
     }
 
     public Employee? GetById(int id)
