@@ -37,3 +37,10 @@ Missing ID: 404. Invalid required fields or email: 400. POST and PUT require nam
 
 ## Lab limitations
 The store is in memory and resets on restart. Each deployment replica has separate data. It is intentionally lightweight for Git/CI/CD/containers and must not be used for real employee information. The health check reports application liveness, not database readiness. The API uses HTTP for the local lab and has no authentication; restrict any cloud deployment to the approved training environment. Never expose real HR records or secrets. Introduce persistence/authentication separately if required. Build and tests must be verified on a .NET 10 machine before class.
+## Employee Management Features
+
+- Employee registration
+- Employee retrieval
+- Employee update
+- Employee deletion
+- Application health check
