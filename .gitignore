@@ -1,0 +1,29 @@
+# .NET build and test outputs
+**/bin/
+**/obj/
+**/TestResults/
+*.trx
+*.user
+*.suo
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+*.pfx
+*.pem
+*.key
+
+# Terraform (later sessions)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.auto.tfvars
+*.auto.tfvars.json

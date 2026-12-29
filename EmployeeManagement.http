@@ -1,0 +1,49 @@
+@baseUrl = http://localhost:5080
+
+### Home
+GET {{baseUrl}}/
+
+### Health
+GET {{baseUrl}}/health
+
+### List
+GET {{baseUrl}}/api/employees
+
+### Retrieve existing
+GET {{baseUrl}}/api/employees/1
+
+### Create (ID 3 on a fresh process; use actual returned ID below)
+POST {{baseUrl}}/api/employees
+Content-Type: application/json
+
+{
+  "name": "Priya Sharma",
+  "email": "priya@example.com",
+  "department": "Finance"
+}
+
+### Update
+PUT {{baseUrl}}/api/employees/3
+Content-Type: application/json
+
+{
+  "name": "Priya Sharma",
+  "email": "priya@example.com",
+  "department": "Engineering"
+}
+
+### Delete
+DELETE {{baseUrl}}/api/employees/3
+
+### Missing employee
+GET {{baseUrl}}/api/employees/999
+
+### Invalid request (400)
+POST {{baseUrl}}/api/employees
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "invalid",
+  "department": "Finance"
+}
