@@ -17,3 +17,4 @@ Epic: Employee Management
 Suggested tasks per story: API implementation, unit testing, API verification, code review. The starter is already implemented so use the tasks to review, verify and subsequently improve the application; do not falsely mark work as done.
 
 When using Azure Repos, associate commits and pull requests with actual work item IDs (e.g. AB#123 is an illustrative placeholder; replace 123). Use the pull request work-item link UI to verify traceability. Remote linking is covered in Session 4.
+Employee list is sorted by name, then by ID.
