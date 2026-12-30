@@ -44,3 +44,4 @@ The store is in memory and resets on restart. Each deployment replica has separa
 - Employee update
 - Employee deletion
 - Application health check
+Local health-check endpoint: /health
