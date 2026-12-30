@@ -9,7 +9,8 @@ public sealed class EmployeeStore
     private readonly Dictionary<int, Employee> _employees = new()
     {
         [1] = new Employee(1, "Ananya Rao", "ananya@example.com", "Engineering"),
-        [2] = new Employee(2, "Ravi Kumar", "ravi@example.com", "Operations")
+        [2] = new Employee(2, "Ravi Kumar", "ravi@example.com", "Operations"),
+        [3] = new Employee(2, "Sumit Kumar", "sumit@example.com", "finance")
     };
     private int _nextId = 3;
 
